@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071426"/><stop offset=".55" stop-color="#102b48"/><stop offset="1" stop-color="#050b16"/></linearGradient>
+ <radialGradient id="earth"><stop stop-color="#4cc9f0"/><stop offset=".7" stop-color="#176b9b"/><stop offset="1" stop-color="#0a2746"/></radialGradient>
+ <linearGradient id="glow" x2="1"><stop stop-color="#5eead4" stop-opacity="0"/><stop offset=".5" stop-color="#5eead4"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+<g fill="#d7eaff" opacity=".7"><circle cx="90" cy="64" r="1.5"/><circle cx="245" cy="285" r="1.2"/><circle cx="405" cy="70" r="1"/><circle cx="600" cy="40" r="1.4"/><circle cx="760" cy="290" r="1.3"/><circle cx="1020" cy="58" r="1.4"/><circle cx="1120" cy="250" r="1"/><circle cx="930" cy="175" r="1.2"/><circle cx="310" cy="160" r="1"/></g>
+<g fill="none" stroke="#5eead4" opacity=".3"><ellipse cx="880" cy="185" rx="285" ry="105" transform="rotate(-24 880 185)" stroke-width="1.4"/><ellipse cx="880" cy="185" rx="230" ry="145" transform="rotate(32 880 185)" stroke-width="1.1"/><path d="M620 185 Q870 -5 1135 185" stroke-dasharray="5 8"/></g>
+<circle cx="920" cy="200" r="112" fill="url(#earth)"/>
+<path d="M820 160l27-34 39 8 18 28-24 20-14 34-36-4-19-27zM938 104l34 16 11 28-18 18-19-14-21-29zM974 216l37-11 26 23-13 39-32 17-24-34z" fill="#54b58a" opacity=".85"/>
+<path d="M810 225 Q920 300 1030 225" fill="none" stroke="#7dd3fc" stroke-width="5" opacity=".35"/>
+<g stroke="#d7eaff" stroke-width="2" fill="none"><path d="M705 86l22-9 22 9-22 9z"/><path d="M727 77v18m-22-9h44"/><path d="M1082 95l18-7 18 7-18 7z"/><path d="M1100 88v14m-18-7h36"/></g>
+<g fill="#5eead4"><circle cx="727" cy="86" r="4"/><circle cx="1100" cy="95" r="4"/></g>
+<path d="M0 315H1200" stroke="url(#glow)" stroke-width="1"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#f8fbff">
+ <text x="64" y="112" font-size="19" letter-spacing="5" fill="#5eead4">SPACE SITUATIONAL AWARENESS</text>
+ <text x="60" y="190" font-size="64" font-weight="700" letter-spacing="2">KAKSHA</text>
+ <text x="64" y="231" font-size="22" fill="#c5d7ea">Space Debris Tracking &amp; Conjunction-Risk Visualization</text>
+ <text x="64" y="281" font-size="15" fill="#8faac5" letter-spacing="2">SGP4 / SDP4  •  CONJUNCTION SCREENING  •  B-PLANE ANALYSIS</text>
+</g>
+</svg>
