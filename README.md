@@ -1,5 +1,9 @@
 # KAKSHA
 
+<p align="center">
+  <img src="assets/kaksha-banner.svg" alt="KAKSHA — Space Debris Tracking and Conjunction-Risk Visualization" width="100%" />
+</p>
+
 **Space Debris Tracking and Conjunction-Risk Visualization**
 Smart India Hackathon — Problem Statement 83
 
@@ -136,6 +140,10 @@ picture. It is the standard tool in conjunction assessment.
 ---
 
 ## 5. The pipeline, end to end
+
+<p align="center">
+  <img src="assets/kaksha-architecture.svg" alt="KAKSHA processing architecture from public orbital data through propagation, conjunction analysis, validation, risk ranking and dashboard explanation" width="100%" />
+</p>
 
 ```
         PUBLIC ORBITAL DATA  (CelesTrak GP + SATCAT)
